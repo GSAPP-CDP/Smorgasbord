@@ -42,8 +42,8 @@ There are a number of standard PBR properties that we can edit in the Principled
 - **Roughness** (the degree to which the material is rough or smooth)
 - **Alpha** (the transparency of the material)
 - **Normal** (the direction of surface curvature, to apply smaller adjustments on top of the normals already described by the geometry)
-- **Transmission** (the degree to which the material transmits light; used for glass and other transparent materials)
-- **Emission** (the degree to which the material emits light; when a material emits light, it overrides the other material properties)
+- **Transmission Weight** (the degree to which the material transmits light; used for glass and other transparent materials)
+- **Emission Color** (the color of light the material emits, with **Emission Strength** starting at 0 by default; when a material emits light, it overrides the other material properties)
 
 In theory, these properties can be measured scientifically for real-world materials, but in practice you will likely use a combination of intuition and experimentation to achieve the desired look.
 
@@ -122,7 +122,7 @@ Some resources for image textures include:
 
 - [Poly Haven Textures (free)](https://polyhaven.com/textures)
 - [Ambient CG Materials (free)](https://ambientcg.com/)
-- [BlenderKit Textures (free)](https://blenderkit.com/textures)
+- [Blendkit Materials (free)](https://www.blendkit.com/materials/)
 - [Quixel Megascans (subscription)](https://quixel.com/megascans)
 - [Poliigon Textures (subscription)](https://poliigon.com/textures)
 
